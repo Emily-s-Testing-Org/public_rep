@@ -1,4 +1,4 @@
-export function getCPUBucket() {
+export function getCPUBuckets() {
   if (!(hardwareConcurrency in navigator)) return 'unknown'
 
   const concurrency = navigator.hardwareConcurrency
